@@ -1,0 +1,27 @@
+version: 2
+models:
+    - name: silver_dim_date
+      config:
+        materialized: view
+      
+    
+    - name: silver_dim_customer
+      config:
+        +materialized: view
+        
+    - name: silver_dim_store
+      config:
+        +materialized: view
+    
+    - name: silver_fact_returns
+      config:
+        +materialized: view
+
+    - name: silver_fact_sales
+      config:
+        +materialized: view
+
+    
+      
+
+        

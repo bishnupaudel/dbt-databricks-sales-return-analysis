@@ -2,11 +2,14 @@ version: 2
 models:
     - name: bronze_dim_date
       config:
-        materialized: view
-
+        materialized: table
+    
+    - name: bronze_dim_customer
+      config:
+        +materialized: table
     - name: bronze_dim_product
       config:
-        materialized: view
+        materialized: table
 
     - name: bronze_fact_sales
       columns:
@@ -17,7 +20,10 @@ models:
         - name: gross_amount
           data_tests:
             - generic_non_negative
-
+    
+    - name: bronze_fact_returns
+      config:
+        +materialized: table
 
     - name: bronze_dim_store
       columns:
