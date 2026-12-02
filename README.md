@@ -1,4 +1,30 @@
-# dbt-tutorial
+# Sales and Return Project
+
+here are two objectives of this project
+ 
+1. To find out total revenue generated year over year and breaking them down into Geo-location and at product levels. This helps to improve or expand business via addressing product demand and supply.  
+ 
+2. To find out total refund amount year over year and breaking this into gender and geo-location level. This may help to develop or adopt strategies and policies reducing the risk of return and better understanding of customer behaviour
+
+To address this, I built a one big table that contains all the information related to sales and returns respectively by modelling available data. Databricks is used for data storage and computing and DBT is used for transformation and data modelling using industry standard medallion architecture of bronze, silver and gold layers.
+ 
+What I have learned from this project:
+- Create a Catalog, Schema and Tables and import datasource files into Databricks
+-  Create virtual environment in VS Code and install the require packages using UV python package manager
+- Connect DBT and Databricks using dbt-databricks adapter
+-  Developing the project using different files dbt_project.yml, profile.yml, properties.yml to describe resources and materialized data either in view, table and incremental order
+- Developing different models inside models folder
+- Handling slow changing dimension inside snapshot
+- Performing generic and singularity data test inside tests folder
+- Developing lookup files inside seeds folder
+- Developing macros and using them in the different layers of data transformation
+- Analysing data inside analyses folder
+- Develop reports using AI/BI Databricks dashboard tool and used Genie for this
+- Viewing lineage and documents in DBT
+- Pushing and tracking all the files into github by creating repository in GIT HU
+
+Databricks report links
+https://lnkd.in/gDJ3Wmui
 
 A dbt project for Sales-and-Return Analysis built on Databricks. It models sales and returns data through a medallion architecture (bronze → silver → gold) using dbt-core and the dbt-databricks adapter.
 
